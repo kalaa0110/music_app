@@ -17,7 +17,7 @@ class AppConstants {
   static const String trackDetails = 'Track Details';
   static const String notAvailable = 'N/A';
 
-  // Detail Screen Labels
+  // Detail Screen Labelss-
   static const String wrapperType = 'Wrapper Type';
   static const String kind = 'Kind';
   static const String artistId = 'Artist ID';
